@@ -1,0 +1,165 @@
+=========================================
+ AI Powered Log Forensics Report
+=========================================
+
+INVESTIGATION SUMMARY
+---------------------
+Total Logs: 22
+Successful Logins: 11
+Failed Logins: 11
+
+FAILED USERS
+------------
+Aman -> 5 failed attempts
+Rohan -> 1 failed attempts
+Vikram -> 2 failed attempts
+Suresh -> 2 failed attempts
+Deepak -> 1 failed attempts
+
+CORRELATION REPORT
+------------------
+Unusual login time detected: User Rahul logged in at 08:20:15.
+Possible brute-force attack: Aman had 5 consecutive failed logins before a successful login.
+Suspicious login activity: Vikram had 2 failed login attempts before a successful login.
+Suspicious login activity: Suresh had 2 failed login attempts before a successful login.
+Unusual login time detected: User Suresh logged in at 18:12:00.
+Unusual login time detected: User Deepak logged in at 22:36:00.
+Unusual login time detected: User Kavya logged in at 23:58:45.
+Repeated failed login attempts detected for user: Aman (5 attempts).
+Suspicious IP detected: 192.168.1.15 generated 5 failed login attempts.
+Multiple users detected from the same IP: 192.168.1.30 -> Kiran, Neha
+
+AI RISK ASSESSMENT
+------------------
+User: Rahul
+Failed Attempts: 0
+Risk Score: 15/100
+Risk Level: LOW
+Reasons:
+- Unusual login time
+
+User: Priya
+Failed Attempts: 0
+Risk Score: 0/100
+Risk Level: LOW
+Reasons:
+- No suspicious activity detected
+
+User: Kiran
+Failed Attempts: 0
+Risk Score: 10/100
+Risk Level: LOW
+Reasons:
+- Shared IP with another user
+
+User: Aman
+Failed Attempts: 5
+Risk Score: 70/100
+Risk Level: HIGH
+Reasons:
+- Repeated failed logins
+- Brute-force pattern detected
+
+User: Rohan
+Failed Attempts: 1
+Risk Score: 5/100
+Risk Level: LOW
+Reasons:
+- Single failed login before successful authentication
+
+User: Neha
+Failed Attempts: 0
+Risk Score: 10/100
+Risk Level: LOW
+Reasons:
+- Shared IP with another user
+
+User: Vikram
+Failed Attempts: 2
+Risk Score: 35/100
+Risk Level: MEDIUM
+Reasons:
+- Multiple failed logins
+- Suspicious login activity
+
+User: Sneha
+Failed Attempts: 0
+Risk Score: 0/100
+Risk Level: LOW
+Reasons:
+- No suspicious activity detected
+
+User: Suresh
+Failed Attempts: 2
+Risk Score: 50/100
+Risk Level: MEDIUM
+Reasons:
+- Multiple failed logins
+- Suspicious login activity
+- Unusual login time
+
+User: Deepak
+Failed Attempts: 1
+Risk Score: 20/100
+Risk Level: LOW
+Reasons:
+- Single failed login before successful authentication
+- Unusual login time
+
+User: Kavya
+Failed Attempts: 0
+Risk Score: 15/100
+Risk Level: LOW
+Reasons:
+- Unusual login time
+
+FORENSIC RECOMMENDATIONS
+------------------------
+User: Rahul
+- Continue routine monitoring.
+
+User: Priya
+- Continue routine monitoring.
+
+User: Kiran
+- Continue routine monitoring.
+
+User: Aman
+- Immediate investigation recommended.
+- Block the suspicious IP address.
+- Reset user password.
+- Enable Multi-Factor Authentication.
+- Review recent login history.
+
+User: Rohan
+- Continue routine monitoring.
+
+User: Neha
+- Continue routine monitoring.
+
+User: Vikram
+- Monitor future login attempts.
+- Verify user identity.
+- Review authentication logs.
+- Recommend password update.
+
+User: Sneha
+- Continue routine monitoring.
+
+User: Suresh
+- Monitor future login attempts.
+- Verify user identity.
+- Review authentication logs.
+- Recommend password update.
+
+User: Deepak
+- Continue routine monitoring.
+
+User: Kavya
+- Continue routine monitoring.
+
+INVESTIGATION CONCLUSION
+------------------------
+High-risk security incidents were detected.
+Possible brute-force activity was identified.
+Immediate investigation is strongly recommended.
